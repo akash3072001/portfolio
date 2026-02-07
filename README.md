@@ -1,7 +1,7 @@
 # Naveen Akash - Cloud Data Engineer Portfolio
 
 A minimalist portfolio showcasing expertise in AWS, GCP, and data engineering.  
-**Live Demo**: [GitHub Pages](https://yourusername.github.io/portfolio)
+**Live Demo**: [GitHub Pages](https://akash3072001.github.io/portfolio)
 
 ## Features
 - Responsive design
