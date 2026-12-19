@@ -1,171 +1,460 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naveen Akash | Cloud Data Engineer</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Naveen Akash R — Data Engineer with 3+ years of experience in GCP, AWS, Databricks, PySpark, Apache Airflow, Kafka, and scalable cloud data platforms.">
+    <meta name="theme-color" content="#f5f5f7" id="theme-color-meta">
+    <title>Naveen Akash R | Data Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preload" as="image" href="./assets/bg-light.jpg">
     <link rel="stylesheet" href="./style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        (function() {
+            try {
+                var saved = localStorage.getItem('portfolio-theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
 </head>
 <body>
-    <nav>
-        <div class="container">
-            <h1>Naveen Akash R</h1>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    <!-- Atmospheric Cloud & Sky Horizon Backdrop (Light & Dark Liquid Glass) -->
+    <div class="liquid-backdrop" aria-hidden="true">
+        <div class="wallpaper-layer wallpaper-light"></div>
+        <div class="wallpaper-layer wallpaper-dark"></div>
+        <div class="wallpaper-vignette"></div>
+    </div>
 
-    <main class="container">
-        <!-- About Section -->
-        <section id="about">
-            <h2><i class="fas fa-user"></i> About Me</h2>
-            <div class="about-grid">
-                <img src="./assets/profile.png" alt="Naveen Akash" class="profile-img">
-                <div class="about-content">
-                    <p class="intro">Cloud Data Engineer with 2+ years of expertise in GCP and AWS. Specialized in building scalable data pipelines, ETL processes, and cloud automation.</p>
-                    <div class="contact-info">
-                        <p><i class="fas fa-phone"></i> +91 8344477797</p>
-                        <p><i class="fas fa-envelope"></i> akash3072001@gmail.com</p>
-                        <p><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</p>
+    <!-- Floating Liquid Glass Navigation Capsule -->
+    <header class="nav-shell">
+        <nav class="glass-nav glass-surface" aria-label="Primary navigation">
+            <a href="#about" class="nav-brand" aria-label="Naveen Akash R — Home">
+                <span class="brand-mark">NA</span>
+                <span class="brand-name">Naveen Akash</span>
+            </a>
+
+            <div class="nav-links-wrap">
+                <ul class="nav-links" id="nav-links">
+                    <li class="nav-active-pill" aria-hidden="true"></li>
+                    <li><a href="#about" class="nav-link active" data-section="about">About</a></li>
+                    <li><a href="#projects" class="nav-link" data-section="projects">Impact</a></li>
+                    <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+                    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                    <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button type="button" class="icon-glass-btn" id="theme-toggle" aria-label="Switch to light mode" title="Toggle light/dark glass theme">
+                    <i class="fas fa-sun icon-sun" aria-hidden="true"></i>
+                    <i class="fas fa-moon icon-moon" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="icon-glass-btn mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <i class="fas fa-bars icon-open" aria-hidden="true"></i>
+                    <i class="fas fa-xmark icon-close" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Liquid Glass Popover Drawer -->
+        <div class="mobile-drawer glass-surface" id="mobile-drawer" aria-hidden="true">
+            <a href="#about" class="drawer-link" data-section="about"><i class="fas fa-user"></i> About</a>
+            <a href="#projects" class="drawer-link" data-section="projects"><i class="fas fa-wand-magic-sparkles"></i> Impact</a>
+            <a href="#experience" class="drawer-link" data-section="experience"><i class="fas fa-briefcase"></i> Experience</a>
+            <a href="#skills" class="drawer-link" data-section="skills"><i class="fas fa-layer-group"></i> Skills</a>
+            <a href="#certifications" class="drawer-link" data-section="certifications"><i class="fas fa-award"></i> Certifications</a>
+            <a href="#education" class="drawer-link" data-section="education"><i class="fas fa-graduation-cap"></i> Education</a>
+            <a href="#contact" class="drawer-link" data-section="contact"><i class="fas fa-paper-plane"></i> Contact</a>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <!-- Hero / About Section -->
+        <section id="about" class="hero-section scroll-section">
+            <div class="hero-bento">
+                <div class="hero-main glass-surface glass-card specular-track reveal">
+                    <div class="eyebrow-row">
+                        <span class="glass-chip status-chip">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Data Engineer · Chennai, India
+                        </span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Naveen Akash R
+                    </h1>
+                    <p class="hero-subtitle">
+                        Building scalable batch &amp; streaming data platforms across GCP, AWS &amp; Databricks.
+                    </p>
+                    <p class="hero-summary">
+                        Data Engineer with 3+ years of experience designing and delivering scalable data solutions on cloud platforms. Skilled in SQL, Python, PySpark, Databricks, GCP, AWS, Airflow, Kafka, Linux, and CI/CD, with expertise in data warehousing and ETL development.
+                    </p>
+
+                    <div class="hero-cta-row">
+                        <a href="assets/resume.pdf" download class="btn-glass-primary">
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                            <span>Download Resume</span>
+                        </a>
+                        <a href="#contact" class="btn-glass-secondary">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-quick-links">
+                        <button type="button" class="quick-pill" data-copy="naveenakashr@gmail.com" title="Copy email address">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <span>naveenakashr@gmail.com</span>
+                            <i class="far fa-copy copy-hint" aria-hidden="true"></i>
+                        </button>
+                        <a href="https://linkedin.com/in/naveen-akash-r" target="_blank" rel="noopener noreferrer" class="quick-pill icon-only" aria-label="LinkedIn profile" title="LinkedIn">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://github.com/akash3072001" target="_blank" rel="noopener noreferrer" class="quick-pill icon-only" aria-label="GitHub profile" title="GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <aside class="hero-portrait-card glass-surface glass-card specular-track reveal" aria-label="Profile overview">
+                    <div class="portrait-lens">
+                        <img src="./assets/profile_photo.jpg" alt="Naveen Akash R" class="profile-img">
+                        <div class="lens-reflection" aria-hidden="true"></div>
+                    </div>
+                    <div class="portrait-meta">
+                        <div class="portrait-role">Data Engineer</div>
+                        <div class="portrait-company">Cognizant · EMEA Data Foundation</div>
+                        <div class="portrait-badges">
+                            <span class="mini-badge">GCP</span>
+                            <span class="mini-badge">AWS</span>
+                            <span class="mini-badge">Databricks</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Impact Metrics Strip -->
+            <div class="metrics-strip">
+                <div class="metric-card glass-surface glass-card specular-track reveal">
+                    <span class="metric-value">3+</span>
+                    <span class="metric-label">Years in Cloud Data Engineering</span>
+                </div>
+                <div class="metric-card glass-surface glass-card specular-track reveal">
+                    <span class="metric-value">30%</span>
+                    <span class="metric-label">BigQuery Query Performance Gain</span>
+                </div>
+                <div class="metric-card glass-surface glass-card specular-track reveal">
+                    <span class="metric-value">60%</span>
+                    <span class="metric-label">Less Source Onboarding Effort</span>
+                </div>
+                <div class="metric-card glass-surface glass-card specular-track reveal">
+                    <span class="metric-value">50%+</span>
+                    <span class="metric-label">AWS ETL Query Speedup (Parquet)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Initiatives / Impact Showcase -->
+        <section id="projects" class="content-section scroll-section">
+            <div class="section-header reveal">
+                <span class="section-eyebrow"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i> Featured Impact</span>
+                <h2>Production Architectures &amp; Solutions</h2>
+                <p class="section-desc">High-reliability data engineering initiatives delivered across multi-cloud enterprise environments.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card glass-surface glass-card specular-track reveal">
+                    <div class="project-top">
+                        <div class="project-icon icon-blue" aria-hidden="true"><i class="fas fa-diagram-project"></i></div>
+                        <span class="impact-pill">-60% Effort</span>
+                    </div>
+                    <h3>Config-Driven Airflow Ingestion Framework</h3>
+                    <p>Engineered a reusable, configuration-driven ingestion framework in Apache Airflow that standardized onboarding for new data sources and minimized code changes across environments.</p>
+                    <div class="chip-row">
+                        <span class="tech-chip">Apache Airflow</span>
+                        <span class="tech-chip">Cloud Composer 3</span>
+                        <span class="tech-chip">Python</span>
+                        <span class="tech-chip">JSON / Configs</span>
+                    </div>
+                </article>
+
+                <article class="project-card glass-surface glass-card specular-track reveal">
+                    <div class="project-top">
+                        <div class="project-icon icon-amber" aria-hidden="true"><i class="fas fa-bolt"></i></div>
+                        <span class="impact-pill">+50% Faster</span>
+                    </div>
+                    <h3>Serverless AWS ETL &amp; Analytics Pipeline</h3>
+                    <p>Designed an event-driven serverless ETL architecture automating ingestion, transformation, analytics, and operational alerting with Parquet-based optimization.</p>
+                    <div class="chip-row">
+                        <span class="tech-chip">EventBridge</span>
+                        <span class="tech-chip">Lambda</span>
+                        <span class="tech-chip">S3</span>
+                        <span class="tech-chip">Glue</span>
+                        <span class="tech-chip">Athena</span>
+                        <span class="tech-chip">SNS</span>
+                    </div>
+                </article>
+
+                <article class="project-card glass-surface glass-card specular-track reveal">
+                    <div class="project-top">
+                        <div class="project-icon icon-cyan" aria-hidden="true"><i class="fas fa-database"></i></div>
+                        <span class="impact-pill">+30% Performance</span>
+                    </div>
+                    <h3>Layered BigQuery Data Warehouse</h3>
+                    <p>Architected and maintained a layered BigQuery warehouse serving EMEA business teams, boosting query performance through partitioning, clustering, and refined SQL transformations.</p>
+                    <div class="chip-row">
+                        <span class="tech-chip">BigQuery</span>
+                        <span class="tech-chip">SQL</span>
+                        <span class="tech-chip">GCS</span>
+                        <span class="tech-chip">Data Modeling</span>
+                    </div>
+                </article>
+
+                <article class="project-card glass-surface glass-card specular-track reveal">
+                    <div class="project-top">
+                        <div class="project-icon icon-violet" aria-hidden="true"><i class="fas fa-wave-square"></i></div>
+                        <span class="impact-pill">End-to-End</span>
+                    </div>
+                    <h3>Oracle → BigQuery Migration &amp; Kafka Streaming</h3>
+                    <p>Executed structured database migrations using Google Cloud Dataflow templates while supporting and enhancing Kafka-to-BigQuery streaming pipelines deployed on AWS ECS.</p>
+                    <div class="chip-row">
+                        <span class="tech-chip">Dataflow</span>
+                        <span class="tech-chip">Oracle</span>
+                        <span class="tech-chip">Kafka</span>
+                        <span class="tech-chip">AWS ECS</span>
+                        <span class="tech-chip">Avro / Parquet</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="content-section scroll-section">
+            <div class="section-header reveal">
+                <span class="section-eyebrow"><i class="fas fa-briefcase" aria-hidden="true"></i> Career</span>
+                <h2>Professional Experience</h2>
+            </div>
+
+            <article class="experience-card glass-surface glass-card specular-track reveal">
+                <div class="exp-header">
+                    <div class="exp-brand">
+                        <div>
+                            <h3>Cognizant Technology Solutions</h3>
+                            <p class="exp-client">Data Engineer · Client: Global Crop Science Enterprise (EMEA Data Foundation)</p>
+                        </div>
+                    </div>
+                    <div class="exp-meta">
+                        <span class="glass-chip date-chip"><i class="far fa-calendar" aria-hidden="true"></i> Sep 2023 – Present</span>
+                        <span class="exp-location"><i class="fas fa-location-dot" aria-hidden="true"></i> Chennai, India</span>
+                    </div>
+                </div>
+
+                <ul class="exp-list">
+                    <li>Owned end-to-end development and production support for multiple <strong>batch and streaming data pipelines</strong>, ensuring reliable data delivery for business users across <strong>EMEA regions</strong>.</li>
+                    <li>Designed and maintained a <strong>layered BigQuery data warehouse architecture</strong>, improving query performance by <strong>30%</strong> through partitioning, clustering, and optimized transformation logic.</li>
+                    <li>Led the migration of <strong>10+ production Airflow DAGs</strong> from <strong>Cloud Composer 2 to Composer 3</strong>, resolving compatibility and access issues while ensuring uninterrupted business operations.</li>
+                    <li>Developed a <strong>configuration-driven ingestion framework in Apache Airflow</strong>, reducing onboarding effort for new data sources by <strong>60%</strong> and minimizing code changes across environments.</li>
+                    <li>Supported and enhanced <strong>Kafka-to-BigQuery streaming pipelines on AWS ECS</strong>, troubleshooting schema and deployment issues to improve platform stability and data reliability.</li>
+                    <li>Designed and implemented a <strong>serverless AWS ETL pipeline</strong> using EventBridge, Lambda, S3, Glue, Athena, and SNS, automating ingestion, transformation, analytics, and alerting while improving query performance by <strong>over 50%</strong> through Parquet-based optimization.</li>
+                    <li>Executed end-to-end data migration from <strong>Oracle databases to Google BigQuery</strong> using Google Cloud Dataflow templates, ensuring efficient and reliable transfer of structured data to the cloud data warehouse.</li>
+                    <li>Managed and supported business applications, deploying <strong>Streamlit solutions on AWS EC2</strong> and configuring Route 53, SSL certificates, and Load Balancers for secure, reliable access.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="content-section scroll-section">
+            <div class="section-header reveal">
+                <span class="section-eyebrow"><i class="fas fa-layer-group" aria-hidden="true"></i> Stack</span>
+                <h2>Technical Skills</h2>
+                <p class="section-desc">Core technologies and practices across cloud platforms, distributed processing, streaming, and DevOps.</p>
+            </div>
+
+            <div class="skills-bento">
+                <div class="skill-card skill-card-wide glass-surface glass-card specular-track reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-blue" aria-hidden="true"><i class="fas fa-cloud"></i></span>
+                        <h3>Cloud Platforms</h3>
+                    </div>
+                    <div class="cloud-subgroups">
+                        <div class="cloud-group">
+                            <span class="subgroup-label">Google Cloud (GCP)</span>
+                            <div class="pill-grid">
+                                <span class="skill-pill">BigQuery</span>
+                                <span class="skill-pill">Cloud Composer</span>
+                                <span class="skill-pill">GCS</span>
+                                <span class="skill-pill">Pub/Sub</span>
+                                <span class="skill-pill">Dataflow</span>
+                                <span class="skill-pill">Dataproc</span>
+                            </div>
+                        </div>
+                        <div class="cloud-group">
+                            <span class="subgroup-label">Amazon Web Services (AWS)</span>
+                            <div class="pill-grid">
+                                <span class="skill-pill">ECS</span>
+                                <span class="skill-pill">Lambda</span>
+                                <span class="skill-pill">S3</span>
+                                <span class="skill-pill">Glue</span>
+                                <span class="skill-pill">Athena</span>
+                                <span class="skill-pill">EC2</span>
+                                <span class="skill-pill">EventBridge</span>
+                                <span class="skill-pill">SNS</span>
+                                <span class="skill-pill">Route 53</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-surface glass-card specular-track reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-cyan" aria-hidden="true"><i class="fas fa-code"></i></span>
+                        <h3>Programming &amp; Data</h3>
+                    </div>
+                    <div class="pill-grid">
+                        <span class="skill-pill">SQL</span>
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">PySpark</span>
+                        <span class="skill-pill">Databricks</span>
+                        <span class="skill-pill">Shell Scripting</span>
+                        <span class="skill-pill">Linux</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-surface glass-card specular-track reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-violet" aria-hidden="true"><i class="fas fa-stream"></i></span>
+                        <h3>Orchestration &amp; Streaming</h3>
+                    </div>
+                    <div class="pill-grid">
+                        <span class="skill-pill">Apache Airflow</span>
+                        <span class="skill-pill">Kafka</span>
+                        <span class="skill-pill">Avro</span>
+                        <span class="skill-pill">JSON</span>
+                        <span class="skill-pill">Parquet</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-surface glass-card specular-track reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-emerald" aria-hidden="true"><i class="fas fa-code-branch"></i></span>
+                        <h3>CI/CD &amp; DevOps</h3>
+                    </div>
+                    <div class="pill-grid">
+                        <span class="skill-pill">Git</span>
+                        <span class="skill-pill">GitHub Actions</span>
+                        <span class="skill-pill">Docker</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-surface glass-card specular-track reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-amber" aria-hidden="true"><i class="fas fa-chart-pie"></i></span>
+                        <h3>Data Engineering &amp; BI</h3>
+                    </div>
+                    <div class="pill-grid">
+                        <span class="skill-pill">ETL / ELT</span>
+                        <span class="skill-pill">Data Warehousing</span>
+                        <span class="skill-pill">Data Modeling</span>
+                        <span class="skill-pill">Data Quality</span>
+                        <span class="skill-pill">Tableau</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Experience Section -->
-        <section id="experience">
-            <h2><i class="fas fa-briefcase"></i> Experience</h2>
-            
-            <div class="experience-item">
-                <h3>Cognizant Technology Solutions</h3>
-                <p class="role">Data Engineer (Full-time)</p>
-                <p class="date">Sept 2023 - Present</p>
-                <div class="details">
-                    <h4>Google Cloud Platform (GCP):</h4>
-                    <ul>
-                        <li>Built data pipelines using BigQuery for processing 10TB+ datasets.</li>
-                        <li>Automated workflows with Cloud Functions, reducing manual effort by 30%.</li>
-                        <li>Managed data storage in Google Cloud Storage (GCS).</li>
-                        <li>Orchestrated workflows using Cloud Composer (Apache Airflow).</li>
-                    </ul>
-                    <h4>Amazon Web Services (AWS):</h4>
-                    <ul>
-                        <li>Deployed applications on EC2 with Load Balancers and Auto Scaling.</li>
-                        <li>Implemented S3 storage solutions with lifecycle policies.</li>
-                        <li>Configured DNS and SSL using Route 53 and ACM.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="experience-item">
-                <h3>Cognizant Technology Solutions</h3>
-                <p class="role">AWS Data Engineer Intern</p>
-                <p class="date">May 2023 - July 2023</p>
-                <div class="details">
-                    <ul>
-                        <li>Developed an automated ETL pipeline (S3 → Lambda → Glue → Athena) that improved processing efficiency by 40%.</li>
-                        <li>Created 5 dynamic dashboards in QuickSight for real-time analytics.</li>
-                        <li>Automated job alerts using SNS, reducing manual monitoring by 20%.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects">
-            <h2><i class="fas fa-code"></i> Projects</h2>
-            <div class="project">
-                <h3>Automated ETL Pipeline (AWS)</h3>
-                <ul>
-                    <li>Tools: S3, Lambda, Glue, Athena, EventBridge</li>
-                    <li>Processed 5M+ records daily with 40% faster execution.</li>
-                </ul>
-            </div>
-            <div class="project">
-                <h3>GCP Data Warehouse</h3>
-                <ul>
-                    <li>Tools: BigQuery, Cloud Composer, GCS</li>
-                    <li>Centralized 15+ data sources for analytics teams.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills">
-            <h2><i class="fas fa-cogs"></i> Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h4>Cloud Platforms</h4>
-                    <ul>
-                        <li>Google Cloud (GCP)</li>
-                        <li>Amazon Web Services (AWS)</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h4>Languages</h4>
-                    <ul>
-                        <li>Python</li>
-                        <li>SQL</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h4>Tools</h4>
-                    <ul>
-                        <li>Apache Airflow</li>
-                        <li>Docker</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
         <!-- Certifications Section -->
-        <section id="certifications">
-            <h2><i class="fas fa-certificate"></i> Certifications</h2>
-            <div class="certs">
-                <div class="cert-item">
-                    <img src="assets/cert_aws_cp.png" alt="AWS practitioner foundational certification Badge">
-                    <p>AWS practitioner foundational</p>
+        <section id="certifications" class="content-section scroll-section">
+            <div class="section-header reveal">
+                <span class="section-eyebrow"><i class="fas fa-award" aria-hidden="true"></i> Credentials</span>
+                <h2>Certifications</h2>
+                <p class="section-desc">Industry-recognized credentials spanning Google Cloud, AWS, and Databricks.</p>
+            </div>
+
+            <div class="certs-grid">
+                <div class="cert-card glass-surface glass-card specular-track reveal">
+                    <div class="cert-pedestal cert-pedestal-round">
+                        <img src="assets/cert_gcp_pde.png" alt="Google Cloud Certified — Professional Data Engineer badge">
+                    </div>
+                    <span class="cert-issuer">Google Cloud</span>
+                    <h3>Professional Data Engineer</h3>
+                    <span class="cert-tier-pill">Certified · Professional</span>
                 </div>
-                <div class="cert-item">
-                    <img src="assets/cert_aws_saa.png" alt="AWS Solutions Architect Associate Certification Badge">
-                    <p>AWS Solutions Architect Associate</p>
+
+                <div class="cert-card glass-surface glass-card specular-track reveal">
+                    <div class="cert-pedestal">
+                        <img src="assets/cert_aws_saa.png" alt="AWS Certified Solutions Architect – Associate badge">
+                    </div>
+                    <span class="cert-issuer">Amazon Web Services</span>
+                    <h3>Solutions Architect – Associate</h3>
+                    <span class="cert-tier-pill">Certified · Associate</span>
                 </div>
-                <div class="cert-item">
-                    <img src="assets/cert_gcp_pde.png" alt="Google Cloud Professional Data Engineer Certification Badge">
-                    <p>Google Cloud Professional Data Engineer</p>
+
+                <div class="cert-card glass-surface glass-card specular-track reveal">
+                    <div class="cert-pedestal">
+                        <img src="assets/cert_databricks_pde.svg" alt="Databricks Certified — Professional Data Engineer badge">
+                    </div>
+                    <span class="cert-issuer">Databricks</span>
+                    <h3>Professional Data Engineer</h3>
+                    <span class="cert-tier-pill">Certified · Professional</span>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2><i class="fas fa-envelope"></i> Contact</h2>
-            <div class="contact-links">
-                <a href="mailto:akash3072001@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-                <a href="https://linkedin.com/in/naveen-akash-r" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                <a href="https://github.com/akash3072001" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-        </section>
+        <!-- Education & Contact Bento -->
+        <section id="education" class="content-section scroll-section">
+            <div class="bottom-bento">
+                <div class="edu-card glass-surface glass-card specular-track reveal">
+                    <span class="section-eyebrow"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</span>
+                    <div class="edu-body">
+                        <h3>B.Tech, Information Technology</h3>
+                        <p class="edu-school">PSNA College of Engineering and Technology</p>
+                        <div class="edu-meta-row">
+                            <span class="glass-chip date-chip"><i class="far fa-calendar" aria-hidden="true"></i> Aug 2019 – May 2023</span>
+                            <span class="impact-pill">CGPA 8.72</span>
+                        </div>
+                    </div>
+                </div>
 
-        <!-- Resume Download -->
-        <section id="resume">
-            <a href="assets/resume.pdf" download class="resume-btn">
-                <i class="fas fa-download"></i> Download Full Resume (PDF)
-            </a>
+                <div id="contact" class="contact-card glass-surface glass-card specular-track reveal">
+                    <span class="section-eyebrow"><i class="fas fa-paper-plane" aria-hidden="true"></i> Contact</span>
+                    <h3>Let’s Build Something Scalable</h3>
+                    <p class="contact-sub">Always open to connecting on data engineering, cloud architecture, and exciting opportunities.</p>
+
+                    <div class="contact-actions">
+                        <a href="mailto:naveenakashr@gmail.com" class="contact-pill">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <span>naveenakashr@gmail.com</span>
+                        </a>
+                        <a href="https://linkedin.com/in/naveen-akash-r" target="_blank" rel="noopener noreferrer" class="contact-pill">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/akash3072001" target="_blank" rel="noopener noreferrer" class="contact-pill">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="assets/resume.pdf" download class="contact-pill contact-pill-primary">
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                            <span>Resume</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2025 Naveen Akash R. All rights reserved.</p>
-    </footer>
+    <!-- Toast Notification for Copy-to-Clipboard -->
+    <div class="glass-toast glass-surface" id="toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle" aria-hidden="true"></i>
+        <span id="toast-message">Copied to clipboard</span>
+    </div>
 
     <script src="./script.js"></script>
 </body>
